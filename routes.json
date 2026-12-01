@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15T03:24:30Z",
+  "updated": "2026-12-01T12:33:33Z",
   "source": "AirLabs + AeroDataBox",
   "routes": {
     "Москва": [
@@ -397,6 +397,7 @@
       "Ереван",
       "Минск",
       "Ош",
+      "Пхукет",
       "Сухум",
       "Хургада",
       "Шарм-эль-Шейх"
@@ -570,8 +571,9 @@
       "Минск",
       "Шарм-эль-Шейх"
     ],
-    "Саранск": [
-      "Анталья"
+    "Ульяновск": [
+      "Анталья",
+      "Хургада"
     ],
     "Архангельск": [
       "Анталья"
@@ -583,6 +585,12 @@
       "Далянь",
       "Пекин",
       "Харбин"
+    ],
+    "Петропавловск-Камчатский": [
+      "Харбин"
+    ],
+    "Саранск": [
+      "Анталья"
     ],
     "Кызыл": [
       "Улан-Батор"
@@ -598,10 +606,6 @@
     ],
     "Барнаул": [
       "Сухум"
-    ],
-    "Ульяновск": [
-      "Анталья",
-      "Хургада"
     ],
     "Магнитогорск": [
       "Астана",
@@ -635,9 +639,6 @@
     ],
     "Томск": [
       "Сухум"
-    ],
-    "Петропавловск-Камчатский": [
-      "Харбин"
     ]
   },
   "destinations": {
@@ -1166,7 +1167,7 @@
         "SU"
       ],
       "days_per_week": 7,
-      "duration_min": 270,
+      "duration_min": 260,
       "apts": [
         "SVO",
         "VKO"
@@ -1181,6 +1182,40 @@
       "duration_min": 325,
       "apts": [
         "SVO"
+      ]
+    },
+    "Москва→Абу-Даби": {
+      "carriers": 4,
+      "airlines": [
+        "DP",
+        "EY",
+        "GA",
+        "SU"
+      ],
+      "days_per_week": 7,
+      "duration_min": 400,
+      "apts": [
+        "SVO",
+        "VKO"
+      ]
+    },
+    "Москва→Анталья": {
+      "carriers": 6,
+      "airlines": [
+        "2S",
+        "DP",
+        "PC",
+        "S7",
+        "TK",
+        "UT"
+      ],
+      "days_per_week": 7,
+      "duration_min": 255,
+      "apts": [
+        "SVO",
+        "DME",
+        "VKO",
+        "ZIA"
       ]
     },
     "Москва→Аддис-Абеба": {
@@ -1199,7 +1234,7 @@
       "airlines": [
         "RJ"
       ],
-      "days_per_week": 4,
+      "days_per_week": 3,
       "duration_min": 320,
       "apts": [
         "DME"
@@ -1216,45 +1251,34 @@
         "DME"
       ]
     },
-    "Москва→Анталья": {
-      "carriers": 5,
+    "Москва→Бухара": {
+      "carriers": 4,
       "airlines": [
-        "2S",
-        "DP",
-        "PC",
+        "HH",
+        "HY",
         "S7",
-        "TK"
+        "UT"
       ],
       "days_per_week": 7,
-      "duration_min": 255,
-      "apts": [
-        "DME",
-        "VKO",
-        "ZIA"
-      ]
-    },
-    "Москва→Бухара": {
-      "carriers": 1,
-      "airlines": [
-        "HH"
-      ],
-      "days_per_week": 1,
       "duration_min": 230,
       "apts": [
-        "DME"
+        "DME",
+        "VKO"
       ]
     },
     "Москва→Бишкек": {
-      "carriers": 3,
+      "carriers": 4,
       "airlines": [
+        "KA",
         "R8",
         "U6",
         "YK"
       ],
       "days_per_week": 7,
-      "duration_min": 245,
+      "duration_min": 250,
       "apts": [
-        "DME"
+        "DME",
+        "VKO"
       ]
     },
     "Москва→Каир": {
@@ -1263,20 +1287,22 @@
         "MS"
       ],
       "days_per_week": 7,
-      "duration_min": 340,
+      "duration_min": 335,
       "apts": [
         "DME"
       ]
     },
     "Москва→Дубай": {
-      "carriers": 1,
+      "carriers": 2,
       "airlines": [
+        "DP",
         "EK"
       ],
       "days_per_week": 7,
-      "duration_min": 425,
+      "duration_min": 395,
       "apts": [
-        "DME"
+        "DME",
+        "VKO"
       ]
     },
     "Москва→Душанбе": {
@@ -1299,7 +1325,7 @@
         "U6"
       ],
       "days_per_week": 7,
-      "duration_min": 190,
+      "duration_min": 210,
       "apts": [
         "DME"
       ]
@@ -1317,24 +1343,83 @@
         "ZIA"
       ]
     },
+    "Москва→Гянджа": {
+      "carriers": 1,
+      "airlines": [
+        "U6"
+      ],
+      "days_per_week": 1,
+      "duration_min": 195,
+      "apts": [
+        "DME"
+      ]
+    },
+    "Москва→Баку": {
+      "carriers": 3,
+      "airlines": [
+        "J2",
+        "S7",
+        "U6"
+      ],
+      "days_per_week": 7,
+      "duration_min": 200,
+      "apts": [
+        "DME",
+        "ZIA"
+      ]
+    },
+    "Москва→Хургада": {
+      "carriers": 1,
+      "airlines": [
+        "MS"
+      ],
+      "days_per_week": 3,
+      "duration_min": 355,
+      "apts": [
+        "DME"
+      ]
+    },
     "Москва→Измир": {
       "carriers": 1,
       "airlines": [
         "PC"
       ],
-      "days_per_week": 7,
+      "days_per_week": 4,
+      "duration_min": 255,
+      "apts": [
+        "VKO"
+      ]
+    },
+    "Москва→Андижан": {
+      "carriers": 2,
+      "airlines": [
+        "HY",
+        "S7"
+      ],
+      "days_per_week": 4,
       "duration_min": 250,
       "apts": [
         "VKO"
       ]
     },
-    "Москва→Абу-Даби": {
+    "Москва→Шымкент": {
+      "carriers": 1,
+      "airlines": [
+        "DV"
+      ],
+      "days_per_week": 6,
+      "duration_min": 225,
+      "apts": [
+        "VKO"
+      ]
+    },
+    "Москва→Даламан": {
       "carriers": 1,
       "airlines": [
         "DP"
       ],
-      "days_per_week": 4,
-      "duration_min": 400,
+      "days_per_week": 6,
+      "duration_min": 310,
       "apts": [
         "VKO"
       ]
@@ -1344,19 +1429,8 @@
       "airlines": [
         "WZ"
       ],
-      "days_per_week": 7,
-      "duration_min": 220,
-      "apts": [
-        "ZIA"
-      ]
-    },
-    "Москва→Баку": {
-      "carriers": 1,
-      "airlines": [
-        "U6"
-      ],
-      "days_per_week": 4,
-      "duration_min": 200,
+      "days_per_week": 3,
+      "duration_min": 210,
       "apts": [
         "ZIA"
       ]
@@ -1477,8 +1551,66 @@
         "FV",
         "SU"
       ],
-      "days_per_week": 7,
+      "days_per_week": 5,
       "duration_min": 295,
+      "apts": [
+        "LED"
+      ]
+    },
+    "Санкт-Петербург→Абу-Даби": {
+      "carriers": 1,
+      "airlines": [
+        "EY"
+      ],
+      "days_per_week": 3,
+      "duration_min": 415,
+      "apts": [
+        "LED"
+      ]
+    },
+    "Санкт-Петербург→Анталья": {
+      "carriers": 3,
+      "airlines": [
+        "PC",
+        "SU",
+        "TK"
+      ],
+      "days_per_week": 7,
+      "duration_min": 265,
+      "apts": [
+        "LED"
+      ]
+    },
+    "Санкт-Петербург→Белград": {
+      "carriers": 1,
+      "airlines": [
+        "JU"
+      ],
+      "days_per_week": 5,
+      "duration_min": 180,
+      "apts": [
+        "LED"
+      ]
+    },
+    "Санкт-Петербург→Бухара": {
+      "carriers": 2,
+      "airlines": [
+        "HY",
+        "S7"
+      ],
+      "days_per_week": 1,
+      "duration_min": 295,
+      "apts": [
+        "LED"
+      ]
+    },
+    "Санкт-Петербург→Бангкок": {
+      "carriers": 1,
+      "airlines": [
+        "SU"
+      ],
+      "days_per_week": 1,
+      "duration_min": 600,
       "apts": [
         "LED"
       ]
@@ -1488,23 +1620,20 @@
       "airlines": [
         "WZ"
       ],
-      "days_per_week": 6,
+      "days_per_week": 4,
       "duration_min": 170,
       "apts": [
         "SVX"
       ]
     },
     "Екатеринбург→Анталья": {
-      "carriers": 5,
+      "carriers": 2,
       "airlines": [
         "2S",
-        "DP",
-        "SU",
-        "U6",
-        "ZF"
+        "SU"
       ],
       "days_per_week": 7,
-      "duration_min": 320,
+      "duration_min": 300,
       "apts": [
         "SVX"
       ]
@@ -1525,8 +1654,8 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 4,
-      "duration_min": 515,
+      "days_per_week": 2,
+      "duration_min": 500,
       "apts": [
         "SVX"
       ]
@@ -1536,7 +1665,7 @@
       "airlines": [
         "U6"
       ],
-      "days_per_week": 7,
+      "days_per_week": 3,
       "duration_min": 170,
       "apts": [
         "SVX"
@@ -1558,8 +1687,45 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 1,
-      "duration_min": 540,
+      "days_per_week": 2,
+      "duration_min": 545,
+      "apts": [
+        "SVX"
+      ]
+    },
+    "Екатеринбург→Дели": {
+      "carriers": 1,
+      "airlines": [
+        "U6"
+      ],
+      "days_per_week": 3,
+      "duration_min": 305,
+      "apts": [
+        "SVX"
+      ]
+    },
+    "Екатеринбург→Дубай": {
+      "carriers": 4,
+      "airlines": [
+        "DP",
+        "EK",
+        "FZ",
+        "U6"
+      ],
+      "days_per_week": 7,
+      "duration_min": 365,
+      "apts": [
+        "SVX"
+      ]
+    },
+    "Екатеринбург→Душанбе": {
+      "carriers": 2,
+      "airlines": [
+        "SZ",
+        "U6"
+      ],
+      "days_per_week": 5,
+      "duration_min": 195,
       "apts": [
         "SVX"
       ]
@@ -1576,26 +1742,23 @@
       ]
     },
     "Новосибирск→Анталья": {
-      "carriers": 3,
+      "carriers": 1,
       "airlines": [
-        "S7",
-        "SU",
-        "ZF"
+        "S7"
       ],
-      "days_per_week": 7,
+      "days_per_week": 2,
       "duration_min": 400,
       "apts": [
         "OVB"
       ]
     },
     "Новосибирск→Андижан": {
-      "carriers": 2,
+      "carriers": 1,
       "airlines": [
-        "HY",
         "S7"
       ],
-      "days_per_week": 3,
-      "duration_min": 180,
+      "days_per_week": 1,
+      "duration_min": 185,
       "apts": [
         "OVB"
       ]
@@ -1628,8 +1791,8 @@
       "airlines": [
         "DV"
       ],
-      "days_per_week": 4,
-      "duration_min": 175,
+      "days_per_week": 2,
+      "duration_min": 185,
       "apts": [
         "OVB"
       ]
@@ -1639,8 +1802,56 @@
       "airlines": [
         "SU"
       ],
+      "days_per_week": 2,
+      "duration_min": 460,
+      "apts": [
+        "OVB"
+      ]
+    },
+    "Новосибирск→Дубай": {
+      "carriers": 3,
+      "airlines": [
+        "EK",
+        "FZ",
+        "S7"
+      ],
+      "days_per_week": 7,
+      "duration_min": 420,
+      "apts": [
+        "OVB"
+      ]
+    },
+    "Новосибирск→Душанбе": {
+      "carriers": 2,
+      "airlines": [
+        "S7",
+        "SZ"
+      ],
+      "days_per_week": 5,
+      "duration_min": 190,
+      "apts": [
+        "OVB"
+      ]
+    },
+    "Новосибирск→Ереван": {
+      "carriers": 1,
+      "airlines": [
+        "S7"
+      ],
       "days_per_week": 4,
-      "duration_min": 455,
+      "duration_min": 310,
+      "apts": [
+        "OVB"
+      ]
+    },
+    "Новосибирск→Фергана": {
+      "carriers": 2,
+      "airlines": [
+        "HY",
+        "S7"
+      ],
+      "days_per_week": 3,
+      "duration_min": 180,
       "apts": [
         "OVB"
       ]
@@ -1650,7 +1861,7 @@
       "airlines": [
         "EY"
       ],
-      "days_per_week": 6,
+      "days_per_week": 7,
       "duration_min": 265,
       "apts": [
         "AER"
@@ -1684,7 +1895,7 @@
       "airlines": [
         "WZ"
       ],
-      "days_per_week": 7,
+      "days_per_week": 5,
       "duration_min": 60,
       "apts": [
         "AER"
@@ -1697,8 +1908,33 @@
         "EK",
         "FZ"
       ],
-      "days_per_week": 6,
-      "duration_min": 240,
+      "days_per_week": 3,
+      "duration_min": 250,
+      "apts": [
+        "AER"
+      ]
+    },
+    "Сочи→Ереван": {
+      "carriers": 2,
+      "airlines": [
+        "3F",
+        "A4"
+      ],
+      "days_per_week": 7,
+      "duration_min": 70,
+      "apts": [
+        "AER"
+      ]
+    },
+    "Сочи→Стамбул": {
+      "carriers": 3,
+      "airlines": [
+        "A4",
+        "FV",
+        "SU"
+      ],
+      "days_per_week": 7,
+      "duration_min": 125,
       "apts": [
         "AER"
       ]
@@ -1719,22 +1955,20 @@
       "airlines": [
         "T5"
       ],
-      "days_per_week": 7,
+      "days_per_week": 6,
       "duration_min": 205,
       "apts": [
         "KZN"
       ]
     },
     "Казань→Анталья": {
-      "carriers": 4,
+      "carriers": 2,
       "airlines": [
         "2S",
-        "DP",
-        "SU",
         "TK"
       ],
-      "days_per_week": 7,
-      "duration_min": 290,
+      "days_per_week": 6,
+      "duration_min": 280,
       "apts": [
         "KZN"
       ]
@@ -1755,30 +1989,58 @@
       "airlines": [
         "N4"
       ],
-      "days_per_week": 3,
-      "duration_min": 200,
-      "apts": [
-        "KZN"
-      ]
-    },
-    "Казань→Даламан": {
-      "carriers": 1,
-      "airlines": [
-        "TK"
-      ],
       "days_per_week": 2,
-      "duration_min": 315,
+      "duration_min": 205,
       "apts": [
         "KZN"
       ]
     },
     "Казань→Дубай": {
-      "carriers": 1,
+      "carriers": 3,
       "airlines": [
-        "DP"
+        "DP",
+        "EK",
+        "FZ"
+      ],
+      "days_per_week": 7,
+      "duration_min": 335,
+      "apts": [
+        "KZN"
+      ]
+    },
+    "Казань→Душанбе": {
+      "carriers": 3,
+      "airlines": [
+        "N4",
+        "SZ",
+        "U6"
+      ],
+      "days_per_week": 7,
+      "duration_min": 215,
+      "apts": [
+        "KZN"
+      ]
+    },
+    "Казань→Ереван": {
+      "carriers": 2,
+      "airlines": [
+        "3F",
+        "WZ"
+      ],
+      "days_per_week": 4,
+      "duration_min": 200,
+      "apts": [
+        "KZN"
+      ]
+    },
+    "Казань→Фергана": {
+      "carriers": 2,
+      "airlines": [
+        "HY",
+        "N4"
       ],
       "days_per_week": 3,
-      "duration_min": 335,
+      "duration_min": 200,
       "apts": [
         "KZN"
       ]
@@ -1789,7 +2051,7 @@
         "FV",
         "SU"
       ],
-      "days_per_week": 5,
+      "days_per_week": 3,
       "duration_min": 175,
       "apts": [
         "KJA"
@@ -1812,7 +2074,7 @@
         "FV",
         "SU"
       ],
-      "days_per_week": 6,
+      "days_per_week": 2,
       "duration_min": 185,
       "apts": [
         "KJA"
@@ -1836,7 +2098,7 @@
         "DV"
       ],
       "days_per_week": 2,
-      "duration_min": 180,
+      "duration_min": 175,
       "apts": [
         "KJA"
       ]
@@ -1847,8 +2109,53 @@
         "SZ",
         "U6"
       ],
-      "days_per_week": 4,
+      "days_per_week": 3,
       "duration_min": 255,
+      "apts": [
+        "KJA"
+      ]
+    },
+    "Красноярск→Ереван": {
+      "carriers": 1,
+      "airlines": [
+        "5G"
+      ],
+      "days_per_week": 1,
+      "duration_min": 390,
+      "apts": [
+        "KJA"
+      ]
+    },
+    "Красноярск→Баку": {
+      "carriers": 1,
+      "airlines": [
+        "IO"
+      ],
+      "days_per_week": 1,
+      "duration_min": 310,
+      "apts": [
+        "KJA"
+      ]
+    },
+    "Красноярск→Пхукет": {
+      "carriers": 1,
+      "airlines": [
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 460,
+      "apts": [
+        "KJA"
+      ]
+    },
+    "Красноярск→Харбин": {
+      "carriers": 2,
+      "airlines": [
+        "FV",
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 230,
       "apts": [
         "KJA"
       ]
@@ -1858,7 +2165,7 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 4,
+      "days_per_week": 2,
       "duration_min": 475,
       "apts": [
         "KHV"
@@ -1869,8 +2176,8 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 3,
-      "duration_min": 490,
+      "days_per_week": 2,
+      "duration_min": 515,
       "apts": [
         "KHV"
       ]
@@ -1882,7 +2189,7 @@
         "HZ",
         "SU"
       ],
-      "days_per_week": 6,
+      "days_per_week": 5,
       "duration_min": 100,
       "apts": [
         "KHV"
@@ -1916,19 +2223,8 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 4,
-      "duration_min": 425,
-      "apts": [
-        "VVO"
-      ]
-    },
-    "Владивосток→Далянь": {
-      "carriers": 1,
-      "airlines": [
-        "HU"
-      ],
-      "days_per_week": 4,
-      "duration_min": 150,
+      "days_per_week": 2,
+      "duration_min": 440,
       "apts": [
         "VVO"
       ]
@@ -1949,8 +2245,8 @@
       "airlines": [
         "SU"
       ],
-      "days_per_week": 4,
-      "duration_min": 460,
+      "days_per_week": 2,
+      "duration_min": 465,
       "apts": [
         "VVO"
       ]
@@ -1987,7 +2283,7 @@
       "airlines": [
         "S7"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 300,
       "apts": [
         "IKT"
@@ -2009,7 +2305,7 @@
       "airlines": [
         "S7"
       ],
-      "days_per_week": 2,
+      "days_per_week": 1,
       "duration_min": 285,
       "apts": [
         "IKT"
@@ -2028,13 +2324,12 @@
       ]
     },
     "Краснодар→Анталья": {
-      "carriers": 2,
+      "carriers": 1,
       "airlines": [
-        "2S",
-        "SU"
+        "2S"
       ],
-      "days_per_week": 7,
-      "duration_min": 150,
+      "days_per_week": 6,
+      "duration_min": 140,
       "apts": [
         "KRR"
       ]
@@ -2066,7 +2361,7 @@
       "airlines": [
         "U6"
       ],
-      "days_per_week": 2,
+      "days_per_week": 1,
       "duration_min": 225,
       "apts": [
         "KRR"
@@ -2085,17 +2380,6 @@
         "KRR"
       ]
     },
-    "Краснодар→Хургада": {
-      "carriers": 1,
-      "airlines": [
-        "SU"
-      ],
-      "days_per_week": 2,
-      "duration_min": 235,
-      "apts": [
-        "KRR"
-      ]
-    },
     "Краснодар→Стамбул": {
       "carriers": 2,
       "airlines": [
@@ -2108,14 +2392,24 @@
         "KRR"
       ]
     },
-    "Уфа→Анталья": {
-      "carriers": 2,
+    "Краснодар→Самарканд": {
+      "carriers": 1,
       "airlines": [
-        "2S",
-        "SU"
+        "A4"
+      ],
+      "days_per_week": 2,
+      "duration_min": 210,
+      "apts": [
+        "KRR"
+      ]
+    },
+    "Уфа→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "2S"
       ],
       "days_per_week": 7,
-      "duration_min": 300,
+      "duration_min": 275,
       "apts": [
         "UFA"
       ]
@@ -2127,7 +2421,7 @@
         "EK",
         "FZ"
       ],
-      "days_per_week": 6,
+      "days_per_week": 5,
       "duration_min": 295,
       "apts": [
         "UFA"
@@ -2140,7 +2434,7 @@
         "SZ",
         "U6"
       ],
-      "days_per_week": 7,
+      "days_per_week": 4,
       "duration_min": 190,
       "apts": [
         "UFA"
@@ -2152,32 +2446,34 @@
         "5G",
         "A4"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 195,
       "apts": [
         "UFA"
       ]
     },
     "Уфа→Хургада": {
-      "carriers": 1,
+      "carriers": 3,
       "airlines": [
-        "FV"
+        "FV",
+        "NE",
+        "SU"
       ],
-      "days_per_week": 2,
-      "duration_min": 385,
+      "days_per_week": 4,
+      "duration_min": 375,
       "apts": [
         "UFA"
       ]
     },
-    "Самара→Анталья": {
+    "Уфа→Стамбул": {
       "carriers": 1,
       "airlines": [
-        "SU"
+        "DP"
       ],
-      "days_per_week": 7,
-      "duration_min": 275,
+      "days_per_week": 3,
+      "duration_min": 305,
       "apts": [
-        "KUF"
+        "UFA"
       ]
     },
     "Самара→Дубай": {
@@ -2198,8 +2494,8 @@
         "SZ",
         "U6"
       ],
-      "days_per_week": 6,
-      "duration_min": 200,
+      "days_per_week": 4,
+      "duration_min": 220,
       "apts": [
         "KUF"
       ]
@@ -2211,20 +2507,21 @@
         "FV",
         "SU"
       ],
-      "days_per_week": 5,
-      "duration_min": 180,
+      "days_per_week": 3,
+      "duration_min": 170,
       "apts": [
         "KUF"
       ]
     },
     "Самара→Хургада": {
-      "carriers": 2,
+      "carriers": 3,
       "airlines": [
         "FV",
+        "NE",
         "SU"
       ],
-      "days_per_week": 4,
-      "duration_min": 355,
+      "days_per_week": 2,
+      "duration_min": 350,
       "apts": [
         "KUF"
       ]
@@ -2240,25 +2537,24 @@
         "KUF"
       ]
     },
-    "Челябинск→Анталья": {
-      "carriers": 2,
-      "airlines": [
-        "2S",
-        "DP"
-      ],
-      "days_per_week": 4,
-      "duration_min": 305,
-      "apts": [
-        "CEK"
-      ]
-    },
-    "Челябинск→Батуми": {
+    "Самара→Худжанд": {
       "carriers": 1,
       "airlines": [
-        "WZ"
+        "U6"
       ],
       "days_per_week": 1,
-      "duration_min": 215,
+      "duration_min": 200,
+      "apts": [
+        "KUF"
+      ]
+    },
+    "Челябинск→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "2S"
+      ],
+      "days_per_week": 4,
+      "duration_min": 295,
       "apts": [
         "CEK"
       ]
@@ -2268,31 +2564,19 @@
       "airlines": [
         "U6"
       ],
-      "days_per_week": 5,
-      "duration_min": 180,
-      "apts": [
-        "CEK"
-      ]
-    },
-    "Челябинск→Хургада": {
-      "carriers": 2,
-      "airlines": [
-        "FV",
-        "SU"
-      ],
       "days_per_week": 2,
-      "duration_min": 385,
+      "duration_min": 185,
       "apts": [
         "CEK"
       ]
     },
-    "Челябинск→Минск": {
+    "Челябинск→Шарм-эль-Шейх": {
       "carriers": 1,
       "airlines": [
-        "WZ"
+        "SM"
       ],
-      "days_per_week": 1,
-      "duration_min": 215,
+      "days_per_week": 2,
+      "duration_min": 360,
       "apts": [
         "CEK"
       ]
@@ -2302,21 +2586,20 @@
       "airlines": [
         "A4"
       ],
-      "days_per_week": 2,
-      "duration_min": 235,
+      "days_per_week": 1,
+      "duration_min": 230,
       "apts": [
         "MRV"
       ]
     },
     "Мин. Воды→Анталья": {
-      "carriers": 3,
+      "carriers": 2,
       "airlines": [
         "2S",
-        "A4",
-        "SU"
+        "A4"
       ],
-      "days_per_week": 7,
-      "duration_min": 160,
+      "days_per_week": 6,
+      "duration_min": 150,
       "apts": [
         "MRV"
       ]
@@ -2326,21 +2609,46 @@
       "airlines": [
         "A4"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 70,
       "apts": [
         "MRV"
       ]
     },
-    "Тюмень→Анталья": {
-      "carriers": 1,
+    "Мин. Воды→Дубай": {
+      "carriers": 3,
       "airlines": [
-        "UT"
+        "A4",
+        "EK",
+        "FZ"
+      ],
+      "days_per_week": 7,
+      "duration_min": 230,
+      "apts": [
+        "MRV"
+      ]
+    },
+    "Мин. Воды→Душанбе": {
+      "carriers": 2,
+      "airlines": [
+        "SZ",
+        "U6"
       ],
       "days_per_week": 2,
-      "duration_min": 330,
+      "duration_min": 190,
       "apts": [
-        "TJM"
+        "MRV"
+      ]
+    },
+    "Мин. Воды→Ереван": {
+      "carriers": 1,
+      "airlines": [
+        "A4"
+      ],
+      "days_per_week": 7,
+      "duration_min": 80,
+      "apts": [
+        "MRV"
       ]
     },
     "Тюмень→Бишкек": {
@@ -2381,7 +2689,7 @@
       "airlines": [
         "N4"
       ],
-      "days_per_week": 2,
+      "days_per_week": 1,
       "duration_min": 185,
       "apts": [
         "TJM"
@@ -2426,23 +2734,10 @@
         "N4",
         "UT"
       ],
-      "days_per_week": 4,
+      "days_per_week": 2,
       "duration_min": 180,
       "apts": [
         "TJM"
-      ]
-    },
-    "Нижний Новгород→Анталья": {
-      "carriers": 3,
-      "airlines": [
-        "SU",
-        "U6",
-        "ZF"
-      ],
-      "days_per_week": 7,
-      "duration_min": 305,
-      "apts": [
-        "GOJ"
       ]
     },
     "Нижний Новгород→Белград": {
@@ -2450,7 +2745,7 @@
       "airlines": [
         "JU"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 220,
       "apts": [
         "GOJ"
@@ -2474,31 +2769,31 @@
         "FV",
         "SU"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 390,
       "apts": [
         "GOJ"
       ]
     },
-    "Пермь→Анталья": {
+    "Нижний Новгород→Шарм-эль-Шейх": {
       "carriers": 2,
       "airlines": [
-        "2S",
-        "DP"
+        "FV",
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 385,
+      "apts": [
+        "GOJ"
+      ]
+    },
+    "Пермь→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "2S"
       ],
       "days_per_week": 7,
       "duration_min": 305,
-      "apts": [
-        "PEE"
-      ]
-    },
-    "Пермь→Батуми": {
-      "carriers": 1,
-      "airlines": [
-        "WZ"
-      ],
-      "days_per_week": 2,
-      "duration_min": 225,
       "apts": [
         "PEE"
       ]
@@ -2508,7 +2803,7 @@
       "airlines": [
         "5G"
       ],
-      "days_per_week": 3,
+      "days_per_week": 2,
       "duration_min": 195,
       "apts": [
         "PEE"
@@ -2526,13 +2821,12 @@
       ]
     },
     "Пермь→Хургада": {
-      "carriers": 2,
+      "carriers": 1,
       "airlines": [
-        "FV",
-        "SU"
+        "NE"
       ],
       "days_per_week": 2,
-      "duration_min": 385,
+      "duration_min": 350,
       "apts": [
         "PEE"
       ]
@@ -2560,6 +2854,17 @@
         "PEE"
       ]
     },
+    "Пермь→Ташкент": {
+      "carriers": 1,
+      "airlines": [
+        "C6"
+      ],
+      "days_per_week": 1,
+      "duration_min": 185,
+      "apts": [
+        "PEE"
+      ]
+    },
     "Омск→Анталья": {
       "carriers": 1,
       "airlines": [
@@ -2577,7 +2882,7 @@
         "HY",
         "S7"
       ],
-      "days_per_week": 2,
+      "days_per_week": 1,
       "duration_min": 160,
       "apts": [
         "OMS"
@@ -2601,19 +2906,7 @@
         "FZ"
       ],
       "days_per_week": 2,
-      "duration_min": 325,
-      "apts": [
-        "VOG"
-      ]
-    },
-    "Волгоград→Ереван": {
-      "carriers": 2,
-      "airlines": [
-        "FV",
-        "SU"
-      ],
-      "days_per_week": 2,
-      "duration_min": 145,
+      "duration_min": 315,
       "apts": [
         "VOG"
       ]
@@ -2623,7 +2916,7 @@
       "airlines": [
         "B2"
       ],
-      "days_per_week": 6,
+      "days_per_week": 1,
       "duration_min": 140,
       "apts": [
         "VOG"
@@ -2640,24 +2933,12 @@
         "VOG"
       ]
     },
-    "Сургут→Анталья": {
+    "Сургут→Бишкек": {
       "carriers": 1,
       "airlines": [
-        "ZF"
-      ],
-      "days_per_week": 3,
-      "duration_min": 410,
-      "apts": [
-        "SGC"
-      ]
-    },
-    "Сургут→Бишкек": {
-      "carriers": 2,
-      "airlines": [
-        "KA",
         "UT"
       ],
-      "days_per_week": 3,
+      "days_per_week": 1,
       "duration_min": 190,
       "apts": [
         "SGC"
@@ -2691,8 +2972,30 @@
         "SZ",
         "UT"
       ],
-      "days_per_week": 4,
-      "duration_min": 210,
+      "days_per_week": 3,
+      "duration_min": 220,
+      "apts": [
+        "SGC"
+      ]
+    },
+    "Сургут→Ош": {
+      "carriers": 1,
+      "airlines": [
+        "KA"
+      ],
+      "days_per_week": 1,
+      "duration_min": 220,
+      "apts": [
+        "SGC"
+      ]
+    },
+    "Сургут→Ташкент": {
+      "carriers": 1,
+      "airlines": [
+        "UT"
+      ],
+      "days_per_week": 1,
+      "duration_min": 215,
       "apts": [
         "SGC"
       ]
@@ -2713,7 +3016,7 @@
       "airlines": [
         "IO"
       ],
-      "days_per_week": 3,
+      "days_per_week": 1,
       "duration_min": 150,
       "apts": [
         "REN"
@@ -2728,17 +3031,6 @@
       "duration_min": 330,
       "apts": [
         "REN"
-      ]
-    },
-    "Нижневартовск→Баку": {
-      "carriers": 1,
-      "airlines": [
-        "IO"
-      ],
-      "days_per_week": 1,
-      "duration_min": 250,
-      "apts": [
-        "NJC"
       ]
     },
     "Нижневартовск→Наманган": {
@@ -2777,13 +3069,13 @@
         "NJC"
       ]
     },
-    "Благовещенск→Пекин": {
+    "Благовещенск→Харбин": {
       "carriers": 1,
       "airlines": [
         "IO"
       ],
       "days_per_week": 1,
-      "duration_min": 150,
+      "duration_min": 70,
       "apts": [
         "BQS"
       ]
@@ -2805,7 +3097,7 @@
         "HZ",
         "SU"
       ],
-      "days_per_week": 2,
+      "days_per_week": 1,
       "duration_min": 150,
       "apts": [
         "UUS"
@@ -2852,7 +3144,7 @@
         "FZ"
       ],
       "days_per_week": 7,
-      "duration_min": 240,
+      "duration_min": 250,
       "apts": [
         "MCX"
       ]
@@ -2868,15 +3160,15 @@
         "MCX"
       ]
     },
-    "Грозный→Анталья": {
+    "Махачкала→Наманган": {
       "carriers": 1,
       "airlines": [
-        "SU"
+        "WZ"
       ],
-      "days_per_week": 2,
-      "duration_min": 165,
+      "days_per_week": 1,
+      "duration_min": 190,
       "apts": [
-        "GRV"
+        "MCX"
       ]
     },
     "Грозный→Дубай": {
@@ -2910,21 +3202,10 @@
         "HY",
         "S7"
       ],
-      "days_per_week": 6,
-      "duration_min": 170,
+      "days_per_week": 4,
+      "duration_min": 160,
       "apts": [
         "GRV"
-      ]
-    },
-    "Владикавказ→Анталья": {
-      "carriers": 1,
-      "airlines": [
-        "DP"
-      ],
-      "days_per_week": 3,
-      "duration_min": 165,
-      "apts": [
-        "OGZ"
       ]
     },
     "Владикавказ→Дубай": {
@@ -2943,7 +3224,7 @@
       "airlines": [
         "DP"
       ],
-      "days_per_week": 6,
+      "days_per_week": 3,
       "duration_min": 160,
       "apts": [
         "OGZ"
@@ -2961,6 +3242,17 @@
         "ASF"
       ]
     },
+    "Астрахань→Хургада": {
+      "carriers": 1,
+      "airlines": [
+        "NE"
+      ],
+      "days_per_week": 1,
+      "duration_min": 325,
+      "apts": [
+        "ASF"
+      ]
+    },
     "Калининград→Анталья": {
       "carriers": 1,
       "airlines": [
@@ -2972,15 +3264,15 @@
         "KGD"
       ]
     },
-    "Саранск→Анталья": {
+    "Ульяновск→Хургада": {
       "carriers": 1,
       "airlines": [
-        "WZ"
+        "NE"
       ],
       "days_per_week": 2,
-      "duration_min": 275,
+      "duration_min": 430,
       "apts": [
-        "SKX"
+        "ULV"
       ]
     },
     "Архангельск→Анталья": {
@@ -3010,10 +3302,21 @@
       "airlines": [
         "R3"
       ],
-      "days_per_week": 3,
-      "duration_min": 165,
+      "days_per_week": 1,
+      "duration_min": 160,
       "apts": [
         "YKS"
+      ]
+    },
+    "Петропавловск-Камчатский→Харбин": {
+      "carriers": 1,
+      "airlines": [
+        "IO"
+      ],
+      "days_per_week": 1,
+      "duration_min": 220,
+      "apts": [
+        "PKC"
       ]
     },
     "Москва→Александрия": {
@@ -3025,17 +3328,6 @@
       "duration_min": 350,
       "apts": [
         "DME"
-      ]
-    },
-    "Москва→Андижан": {
-      "carriers": 1,
-      "airlines": [
-        "C6"
-      ],
-      "days_per_week": 1,
-      "duration_min": 255,
-      "apts": [
-        "ZIA"
       ]
     },
     "Москва→Астана": {
@@ -3077,22 +3369,6 @@
       "carriers": 2,
       "days_per_week": null,
       "duration_min": 575
-    },
-    "Москва→Гянджа": {
-      "carriers": 1,
-      "airlines": [
-        "U6"
-      ],
-      "days_per_week": 2,
-      "duration_min": 190,
-      "apts": [
-        "DME"
-      ]
-    },
-    "Москва→Даламан": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 320
     },
     "Москва→Дели": {
       "carriers": 1,
@@ -3252,11 +3528,6 @@
       "days_per_week": null,
       "duration_min": 595
     },
-    "Москва→Хургада": {
-      "carriers": 3,
-      "days_per_week": null,
-      "duration_min": 385
-    },
     "Москва→Чэнду": {
       "carriers": 1,
       "days_per_week": null,
@@ -3277,33 +3548,10 @@
       "days_per_week": null,
       "duration_min": 385
     },
-    "Москва→Шымкент": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 240
-    },
     "Москва→Эр-Рияд": {
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 385
-    },
-    "Санкт-Петербург→Абу-Даби": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 375
-    },
-    "Санкт-Петербург→Анталья": {
-      "carriers": 3,
-      "airlines": [
-        "PC",
-        "SU",
-        "TK"
-      ],
-      "days_per_week": 7,
-      "duration_min": 370,
-      "apts": [
-        "LED"
-      ]
     },
     "Санкт-Петербург→Астана": {
       "carriers": 1,
@@ -3314,11 +3562,6 @@
       "carriers": 3,
       "days_per_week": null,
       "duration_min": 245
-    },
-    "Санкт-Петербург→Бангкок": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 598
     },
     "Санкт-Петербург→Батуми": {
       "carriers": 1,
@@ -3331,20 +3574,10 @@
         "LED"
       ]
     },
-    "Санкт-Петербург→Белград": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 180
-    },
     "Санкт-Петербург→Бишкек": {
       "carriers": 2,
       "days_per_week": null,
       "duration_min": 290
-    },
-    "Санкт-Петербург→Бухара": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 295
     },
     "Санкт-Петербург→Дубай": {
       "carriers": 2,
@@ -3485,27 +3718,6 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 405
-    },
-    "Екатеринбург→Дели": {
-      "carriers": 1,
-      "airlines": [
-        "U6"
-      ],
-      "days_per_week": null,
-      "duration_min": 305,
-      "apts": [
-        "SVX"
-      ]
-    },
-    "Екатеринбург→Дубай": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 330
-    },
-    "Екатеринбург→Душанбе": {
-      "carriers": 3,
-      "days_per_week": null,
-      "duration_min": 190
     },
     "Екатеринбург→Ереван": {
       "carriers": 3,
@@ -3651,27 +3863,6 @@
         "OVB"
       ]
     },
-    "Новосибирск→Дубай": {
-      "carriers": 1,
-      "airlines": [
-        "FZ"
-      ],
-      "days_per_week": 7,
-      "duration_min": 400,
-      "apts": [
-        "OVB"
-      ]
-    },
-    "Новосибирск→Душанбе": {
-      "carriers": 2,
-      "days_per_week": null,
-      "duration_min": 193
-    },
-    "Новосибирск→Ереван": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 300
-    },
     "Новосибирск→Коломбо": {
       "carriers": 1,
       "airlines": [
@@ -3780,17 +3971,6 @@
       "days_per_week": null,
       "duration_min": 215
     },
-    "Сочи→Ереван": {
-      "carriers": 1,
-      "airlines": [
-        "3F"
-      ],
-      "days_per_week": 7,
-      "duration_min": 70,
-      "apts": [
-        "AER"
-      ]
-    },
     "Сочи→Маскат": {
       "carriers": 1,
       "days_per_week": null,
@@ -3810,11 +3990,6 @@
       "carriers": 2,
       "days_per_week": null,
       "duration_min": 200
-    },
-    "Сочи→Стамбул": {
-      "carriers": 3,
-      "days_per_week": null,
-      "duration_min": 135
     },
     "Сочи→Ташкент": {
       "carriers": 3,
@@ -3877,15 +4052,16 @@
         "KZN"
       ]
     },
-    "Казань→Душанбе": {
-      "carriers": 3,
-      "days_per_week": null,
-      "duration_min": 208
-    },
-    "Казань→Ереван": {
-      "carriers": 2,
-      "days_per_week": null,
-      "duration_min": 190
+    "Казань→Даламан": {
+      "carriers": 1,
+      "airlines": [
+        "TK"
+      ],
+      "days_per_week": 2,
+      "duration_min": 315,
+      "apts": [
+        "KZN"
+      ]
     },
     "Казань→Минск": {
       "carriers": 1,
@@ -3974,22 +4150,6 @@
       "days_per_week": null,
       "duration_min": 340
     },
-    "Красноярск→Баку": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 300
-    },
-    "Красноярск→Ереван": {
-      "carriers": 1,
-      "airlines": [
-        "5G"
-      ],
-      "days_per_week": 1,
-      "duration_min": 360,
-      "apts": [
-        "KJA"
-      ]
-    },
     "Красноярск→Наманган": {
       "carriers": 1,
       "days_per_week": null,
@@ -4005,11 +4165,6 @@
       "days_per_week": null,
       "duration_min": 230
     },
-    "Красноярск→Пхукет": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 455
-    },
     "Красноярск→Санья": {
       "carriers": 1,
       "days_per_week": null,
@@ -4024,11 +4179,6 @@
       "carriers": 4,
       "days_per_week": null,
       "duration_min": 225
-    },
-    "Красноярск→Харбин": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 220
     },
     "Красноярск→Худжанд": {
       "carriers": 1,
@@ -4070,6 +4220,17 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 240
+    },
+    "Владивосток→Далянь": {
+      "carriers": 1,
+      "airlines": [
+        "HU"
+      ],
+      "days_per_week": 4,
+      "duration_min": 150,
+      "apts": [
+        "VVO"
+      ]
     },
     "Владивосток→Пекин": {
       "carriers": 2,
@@ -4153,17 +4314,6 @@
       "days_per_week": null,
       "duration_min": 228
     },
-    "Краснодар→Самарканд": {
-      "carriers": 1,
-      "airlines": [
-        "A4"
-      ],
-      "days_per_week": 1,
-      "duration_min": 200,
-      "apts": [
-        "KRR"
-      ]
-    },
     "Краснодар→Ташкент": {
       "carriers": 1,
       "days_per_week": null,
@@ -4178,6 +4328,17 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 230
+    },
+    "Краснодар→Хургада": {
+      "carriers": 1,
+      "airlines": [
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 235,
+      "apts": [
+        "KRR"
+      ]
     },
     "Краснодар→Шарм-эль-Шейх": {
       "carriers": 3,
@@ -4221,11 +4382,6 @@
       "days_per_week": null,
       "duration_min": 510
     },
-    "Уфа→Стамбул": {
-      "carriers": 2,
-      "days_per_week": null,
-      "duration_min": 305
-    },
     "Уфа→Сухум": {
       "carriers": 2,
       "airlines": [
@@ -4257,6 +4413,17 @@
       "carriers": 2,
       "days_per_week": null,
       "duration_min": 345
+    },
+    "Самара→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "SU"
+      ],
+      "days_per_week": 7,
+      "duration_min": 275,
+      "apts": [
+        "KUF"
+      ]
     },
     "Самара→Батуми": {
       "carriers": 1,
@@ -4311,17 +4478,6 @@
       "days_per_week": null,
       "duration_min": 150
     },
-    "Самара→Худжанд": {
-      "carriers": 1,
-      "airlines": [
-        "U6"
-      ],
-      "days_per_week": 1,
-      "duration_min": 200,
-      "apts": [
-        "KUF"
-      ]
-    },
     "Самара→Шарджа": {
       "carriers": 1,
       "days_per_week": null,
@@ -4343,10 +4499,32 @@
         "CEK"
       ]
     },
+    "Челябинск→Батуми": {
+      "carriers": 1,
+      "airlines": [
+        "WZ"
+      ],
+      "days_per_week": 1,
+      "duration_min": 215,
+      "apts": [
+        "CEK"
+      ]
+    },
     "Челябинск→Ереван": {
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 210
+    },
+    "Челябинск→Минск": {
+      "carriers": 1,
+      "airlines": [
+        "WZ"
+      ],
+      "days_per_week": 1,
+      "duration_min": 215,
+      "apts": [
+        "CEK"
+      ]
     },
     "Челябинск→Ош": {
       "carriers": 1,
@@ -4364,10 +4542,17 @@
         "CEK"
       ]
     },
-    "Челябинск→Шарм-эль-Шейх": {
+    "Челябинск→Хургада": {
       "carriers": 2,
-      "days_per_week": null,
-      "duration_min": 370
+      "airlines": [
+        "FV",
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 385,
+      "apts": [
+        "CEK"
+      ]
     },
     "Мин. Воды→Астана": {
       "carriers": 1,
@@ -4378,27 +4563,6 @@
       "carriers": 1,
       "days_per_week": 1,
       "duration_min": 170
-    },
-    "Мин. Воды→Дубай": {
-      "carriers": 1,
-      "airlines": [
-        "A4"
-      ],
-      "days_per_week": 1,
-      "duration_min": 230,
-      "apts": [
-        "MRV"
-      ]
-    },
-    "Мин. Воды→Душанбе": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 185
-    },
-    "Мин. Воды→Ереван": {
-      "carriers": 3,
-      "days_per_week": null,
-      "duration_min": 80
     },
     "Мин. Воды→Минск": {
       "carriers": 1,
@@ -4456,6 +4620,17 @@
       "days_per_week": null,
       "duration_min": 220
     },
+    "Тюмень→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "UT"
+      ],
+      "days_per_week": 2,
+      "duration_min": 330,
+      "apts": [
+        "TJM"
+      ]
+    },
     "Тюмень→Батуми": {
       "carriers": 1,
       "days_per_week": null,
@@ -4475,6 +4650,19 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 220
+    },
+    "Нижний Новгород→Анталья": {
+      "carriers": 3,
+      "airlines": [
+        "SU",
+        "U6",
+        "ZF"
+      ],
+      "days_per_week": 7,
+      "duration_min": 305,
+      "apts": [
+        "GOJ"
+      ]
     },
     "Нижний Новгород→Батуми": {
       "carriers": 1,
@@ -4508,18 +4696,13 @@
       "days_per_week": null,
       "duration_min": 193
     },
-    "Нижний Новгород→Шарм-эль-Шейх": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 375
-    },
-    "Пермь→Ташкент": {
+    "Пермь→Батуми": {
       "carriers": 1,
       "airlines": [
-        "C6"
+        "WZ"
       ],
-      "days_per_week": null,
-      "duration_min": 190,
+      "days_per_week": 2,
+      "duration_min": 225,
       "apts": [
         "PEE"
       ]
@@ -4551,6 +4734,29 @@
       "days_per_week": null,
       "duration_min": 160
     },
+    "Волгоград→Ереван": {
+      "carriers": 2,
+      "airlines": [
+        "FV",
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 145,
+      "apts": [
+        "VOG"
+      ]
+    },
+    "Сургут→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "ZF"
+      ],
+      "days_per_week": 3,
+      "duration_min": 410,
+      "apts": [
+        "SGC"
+      ]
+    },
     "Сургут→Ереван": {
       "carriers": 1,
       "airlines": [
@@ -4561,16 +4767,6 @@
       "apts": [
         "SGC"
       ]
-    },
-    "Сургут→Ош": {
-      "carriers": 2,
-      "days_per_week": null,
-      "duration_min": 153
-    },
-    "Сургут→Ташкент": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 215
     },
     "Сургут→Фергана": {
       "carriers": 1,
@@ -4605,6 +4801,28 @@
         "REN"
       ]
     },
+    "Нижневартовск→Баку": {
+      "carriers": 1,
+      "airlines": [
+        "IO"
+      ],
+      "days_per_week": 1,
+      "duration_min": 250,
+      "apts": [
+        "NJC"
+      ]
+    },
+    "Благовещенск→Пекин": {
+      "carriers": 1,
+      "airlines": [
+        "IO"
+      ],
+      "days_per_week": 1,
+      "duration_min": 150,
+      "apts": [
+        "BQS"
+      ]
+    },
     "Южно-Сахалинск→Пекин": {
       "carriers": 1,
       "days_per_week": null,
@@ -4632,11 +4850,6 @@
         "MCX"
       ]
     },
-    "Махачкала→Наманган": {
-      "carriers": 1,
-      "days_per_week": null,
-      "duration_min": 190
-    },
     "Махачкала→Ташкент": {
       "carriers": 2,
       "days_per_week": null,
@@ -4646,6 +4859,17 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 118
+    },
+    "Грозный→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "SU"
+      ],
+      "days_per_week": 2,
+      "duration_min": 165,
+      "apts": [
+        "GRV"
+      ]
     },
     "Грозный→Бишкек": {
       "carriers": 1,
@@ -4658,6 +4882,17 @@
         "GRV"
       ]
     },
+    "Владикавказ→Анталья": {
+      "carriers": 1,
+      "airlines": [
+        "DP"
+      ],
+      "days_per_week": 3,
+      "duration_min": 165,
+      "apts": [
+        "OGZ"
+      ]
+    },
     "Владикавказ→Хургада": {
       "carriers": 1,
       "airlines": [
@@ -4667,17 +4902,6 @@
       "duration_min": 240,
       "apts": [
         "OGZ"
-      ]
-    },
-    "Астрахань→Хургада": {
-      "carriers": 1,
-      "airlines": [
-        "NE"
-      ],
-      "days_per_week": 1,
-      "duration_min": 265,
-      "apts": [
-        "ASF"
       ]
     },
     "Калининград→Ереван": {
@@ -4701,15 +4925,15 @@
       "days_per_week": null,
       "duration_min": 290
     },
-    "Кызыл→Улан-Батор": {
+    "Саранск→Анталья": {
       "carriers": 1,
       "airlines": [
-        "KV"
+        "WZ"
       ],
       "days_per_week": 2,
-      "duration_min": 165,
+      "duration_min": 275,
       "apts": [
-        "KYZ"
+        "SKX"
       ]
     },
     "Якутск→Далянь": {
@@ -4727,6 +4951,17 @@
       "carriers": 1,
       "days_per_week": null,
       "duration_min": 270
+    },
+    "Кызыл→Улан-Батор": {
+      "carriers": 1,
+      "airlines": [
+        "KV"
+      ],
+      "days_per_week": 2,
+      "duration_min": 165,
+      "apts": [
+        "KYZ"
+      ]
     },
     "Мурманск→Минск": {
       "carriers": 1,
@@ -4770,17 +5005,6 @@
       "duration_min": 255,
       "apts": [
         "BAX"
-      ]
-    },
-    "Ульяновск→Хургада": {
-      "carriers": 1,
-      "airlines": [
-        "NE"
-      ],
-      "days_per_week": 2,
-      "duration_min": 350,
-      "apts": [
-        "ULV"
       ]
     },
     "Магнитогорск→Минск": {
